@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mariam Jamoun | Independent Digital Designer</title>
+  <meta name="description" content="Mariam Jamoun — independent digital designer building modern, responsive websites for businesses and brands.">
+
+  <!-- Fonts: Fraunces (display serif) + Inter (body sans) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ==================== HEADER / NAVIGATION ==================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a href="#home" class="logo">MARIAM JAMOUN</a>
+
+      <nav class="main-nav" id="mainNav">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <a href="#contact" class="btn btn-primary nav-cta">Let's Work Together</a>
+      </nav>
+
+      <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav" aria-label="Open menu">
+        <span class="menu-toggle-bar"></span>
+        <span class="menu-toggle-bar"></span>
+        <span class="menu-toggle-bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <section id="home" class="hero-section" data-reveal>
+      <!-- Decorative shapes: purely visual, hidden from assistive tech -->
+      <div class="hero-decor" aria-hidden="true">
+        <span class="hero-shape hero-shape--ring"></span>
+        <span class="hero-shape hero-shape--pink"></span>
+        <span class="hero-shape hero-shape--gold"></span>
+      </div>
+
+      <div class="hero-inner">
+        <p class="eyebrow">Independent Digital Designer</p>
+
+        <h1 class="hero-heading">Building digital experiences that stand out.</h1>
+
+        <p class="hero-description">
+          I design modern, responsive websites that help businesses build a strong digital presence.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary">View My Work</a>
+          <a href="#contact" class="btn btn-outline">Let's Work Together</a>
+        </div>
+
+        <ul class="hero-features">
+          <li class="hero-feature">Modern Design</li>
+          <li class="hero-feature">Responsive</li>
+          <li class="hero-feature">Built With Care</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ==================== PROJECTS SECTION ==================== -->
+    <section id="projects" class="projects-section" data-reveal>
+      <h2 class="section-title">Selected Work</h2>
+
+      <div class="projects-grid">
+
+        <!-- Project 1: Atlas -->
+        <article class="project-card">
+          <span class="project-number">01</span>
+          <div class="project-visual project-visual--atlas" role="img" aria-label="Atlas Services business website homepage preview">
+            <div class="mockup mockup--atlas" aria-hidden="true">
+              <div class="mockup-browserbar">
+                <span class="mockup-dot"></span>
+                <span class="mockup-dot"></span>
+                <span class="mockup-dot"></span>
+              </div>
+              <div class="mockup-nav">
+                <span class="mockup-nav-logo"></span>
+                <span class="mockup-nav-link"></span>
+                <span class="mockup-nav-link"></span>
+                <span class="mockup-nav-link"></span>
+                <span class="mockup-nav-cta"></span>
+              </div>
+              <div class="mockup-hero">
+                <span class="mockup-hero-line mockup-hero-line--wide"></span>
+                <span class="mockup-hero-line mockup-hero-line--mid"></span>
+                <span class="mockup-hero-button"></span>
+              </div>
+              <div class="mockup-cards">
+                <span class="mockup-card"></span>
+                <span class="mockup-card"></span>
+                <span class="mockup-card"></span>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3 class="project-name">Atlas</h3>
+            <p class="project-meta">Atlas Services &middot; Business Website</p>
+          </div>
+        </article>
+
+        <!-- Project 2: Dar Zina -->
+        <article class="project-card">
+          <span class="project-number">02</span>
+          <div class="project-visual project-visual--darzina" role="img" aria-label="Dar Zina restaurant website homepage preview">
+            <div class="mockup mockup--darzina" aria-hidden="true">
+              <div class="mockup-browserbar mockup-browserbar--light">
+                <span class="mockup-dot"></span>
+                <span class="mockup-dot"></span>
+                <span class="mockup-dot"></span>
+              </div>
+              <div class="mockup-nav mockup-nav--centered">
+                <span class="mockup-nav-wordmark"></span>
+              </div>
+              <div class="mockup-hero mockup-hero--centered">
+                <span class="mockup-hero-script"></span>
+                <span class="mockup-hero-line mockup-hero-line--wide mockup-hero-line--dark"></span>
+                <span class="mockup-hero-button mockup-hero-button--outline"></span>
+              </div>
+              <div class="mockup-menu-rows">
+                <span class="mockup-menu-row"></span>
+                <span class="mockup-menu-row"></span>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3 class="project-name">Dar Zina</h3>
+            <p class="project-meta">Dar Zina &middot; Restaurant Website</p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ==================== SERVICES SECTION ==================== -->
+    <section id="services" class="services-section" data-reveal>
+      <p class="eyebrow">Capabilities</p>
+      <h2 class="section-heading">What I Do</h2>
+
+      <div class="services-grid">
+
+        <article class="service-card">
+          <span class="service-number">01</span>
+          <h3 class="service-title">Web Design</h3>
+          <p class="service-description">
+            Distinct visual systems that make your brand feel credible, considered and clear.
+          </p>
+        </article>
+
+        <article class="service-card">
+          <span class="service-number">02</span>
+          <h3 class="service-title">Responsive Websites</h3>
+          <p class="service-description">
+            Fluent experiences that look sharp, load cleanly and work beautifully everywhere.
+          </p>
+        </article>
+
+        <article class="service-card">
+          <span class="service-number">03</span>
+          <h3 class="service-title">Landing Pages</h3>
+          <p class="service-description">
+            Focused, high-impact pages designed to bring your next offer into focus.
+          </p>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ==================== ABOUT SECTION ==================== -->
+    <section id="about" class="about-section" data-reveal>
+      <div class="about-grid">
+        <div class="about-lead">
+          <p class="eyebrow">About Mariam</p>
+          <h2 class="section-heading">Designing With Purpose.</h2>
+        </div>
+
+        <div class="about-details">
+          <p class="about-description">
+            I focus on creating clean, modern and user-friendly websites for businesses and brands.
+          </p>
+          <p class="about-description">
+            Every detail is shaped to make your work feel easier to understand, more memorable and ready to grow.
+          </p>
+
+          <a href="#contact" class="btn btn-outline">More About Me</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== FINAL CTA SECTION ==================== -->
+    <section class="final-cta-section" data-reveal>
+      <div class="cta-decor" aria-hidden="true"></div>
+      <div class="cta-inner">
+        <p class="eyebrow eyebrow--light">Designing For What's Next</p>
+        <h2 class="cta-heading">Start Something Distinct</h2>
+        <p class="cta-subheading">Have a project in mind?</p>
+        <p class="cta-description">
+          Let's create something modern, memorable and built for your business.
+        </p>
+        <a href="#contact" class="btn btn-gold">Start a Conversation</a>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT SECTION ==================== -->
+    <section id="contact" class="contact-section" data-reveal>
+      <div class="contact-grid">
+
+        <div class="contact-intro">
+          <p class="eyebrow">Contact</p>
+          <h2 class="section-heading">Let's talk about your project.</h2>
+          <p class="contact-description">
+            Tell me a little about what you need and I'll get back to you shortly.
+          </p>
+
+          <!-- Replace YOUR_PHONE_NUMBER with your real WhatsApp number, digits only, country code first (e.g. 15551234567) -->
+          <a href="https://wa.me/212674365748" class="btn btn-outline whatsapp-link" target="_blank" rel="noopener noreferrer">
+            Contact me on WhatsApp
+          </a>
+        </div>
+
+        <div class="contact-form-wrap">
+          <form class="contact-form" id="contactForm" action="" method="POST" novalidate>
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" autocomplete="name" required>
+              <span class="form-error" id="nameError" role="alert"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" autocomplete="email" required>
+              <span class="form-error" id="emailError" role="alert"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" required></textarea>
+              <span class="form-error" id="messageError" role="alert"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary form-submit">Send Message</button>
+
+            <p class="form-success" id="formSuccess" role="status" aria-live="polite" hidden>
+              Thanks! Your message is ready to send.
+            </p>
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <p class="footer-name">MARIAM JAMOUN</p>
+        <p class="footer-role">Web Designer</p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <ul class="footer-nav-list">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <p class="footer-copy">&copy; <span id="footerYear"></span> Mariam Jamoun. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
